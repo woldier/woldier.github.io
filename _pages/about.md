@@ -37,6 +37,7 @@ I'm driven by the impact of technology, especially in the fields of
 
 # 🔥 News
 - **[2027.01]** &nbsp;🎉🎉 One paper is accepted by **TGRS** ([VLBridge]())!
+- **[2026.10]** &nbsp;🏆🏆 Win National Scholarship for Ph.D Students!
 - **[2026.07]** &nbsp;🎉🎉 One paper is accepted by **TGRS** ([MsRE](https://ieeexplore.ieee.org/document/11599658))!
 - **[2026.05]** &nbsp;🎉🎉 One paper is accepted by **TGRS** ([EntSeg](https://ieeexplore.ieee.org/abstract/document/11534173/))! 
 - **[2026.03]** &nbsp;🎉🎉 One paper is accepted by **TGRS** ([Bridge](https://ieeexplore.ieee.org/document/11434537))! 
@@ -47,7 +48,7 @@ I'm driven by the impact of technology, especially in the fields of
 
 - **[2025.06]** &nbsp;🧑‍🎓🧑‍🎓 I have graduated with a M.S degree! 
 - **[2025.05]** &nbsp;🏆🏆 Win Outstanding Graduate Student!
-- **[2024.10]** &nbsp;🏆🏆 Win National Scholarship for Graduate Student!
+- **[2024.10]** &nbsp;🏆🏆 Win National Scholarship for Master's Students!
 - **[2024.05]** &nbsp;🎉🎉 One paper is accepted by **TGRS** ([TEMSGnet](https://ieeexplore.ieee.org/abstract/document/10533855/))!  
 - **[2024.04]** &nbsp;🎉🎉 One paper is accepted by **CIBM** ([EEGDiR](https://ieeexplore.ieee.org/abstract/document/10533855))!
 
@@ -242,8 +243,9 @@ Fei Deng, **Bin Wang***, Peifan Jiang, Xuben Wang, Ming Guo
 [//]: # (- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet]&#40;https://github.com&#41;, A, B, C, **CVPR 2020**)
 
 # 🎖 Honors and Awards
+- *2026.10*, National Scholarship for PhD's Students, Ministry of Education, China \| 博士生国家奖学金
 - *2025.05*, Outstanding Graduate Student, Ministry of Education, China \| 四川省优秀毕业生
-- *2024.10*, National Scholarship for Postgraduate Student, Ministry of Education, China \| 研究生国家奖学金
+- *2024.10*, National Scholarship for Master's Students, Ministry of Education, China \| 研究生国家奖学金
 - *2024.10*, First Class Postgraduate Scholarship, Ministry of Education, China \| 一等学业奖学金. 
 
 # 💻 Reviewer
